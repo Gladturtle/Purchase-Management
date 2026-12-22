@@ -1,5 +1,7 @@
 # Purchase Management
 
+This uses a React frontend along with a REST API backend to keep track of items required in a certain order. It is to be deployed on a single machine and deployed locally via Caddy.
+
 A web app for a switchboard and panel manufacturer to track every project's purchases, costs, profitability and production status. Several people use it at the same time on a local network, with separate owner and employee access.
 
 **Stack:** FastAPI · SQLite · React 19 · Vite · Caddy (HTTPS reverse proxy)
