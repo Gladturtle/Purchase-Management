@@ -1,0 +1,11 @@
+1. Purchase Order Value, Profit Margin(should show loss)(Actual and Expected), Date of Invoice
+
+2. Financial report section (monthly), GST specifier, 
+
+3. All purchases(fabrication, ..) should have a handling & transportation charges fill value
+
+4. Set up archive section for completed projects
+
+5. All entries should show current expenditure, po value and p/l percentage on the home dashboard
+
+6. Add project staus page - should have stages and no of panels - every stage change should have a expected date, actual date and remark as to reason for delay

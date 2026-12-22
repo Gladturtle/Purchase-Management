@@ -1,0 +1,30 @@
+# ---- Sensitive: never commit ----
+# Session signing key
+backend/.jwt_secret
+# Live database (users, password hashes, projects, financials) and its WAL files
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/*.db-journal
+*.sqlite
+*.sqlite3
+# Backups of the database
+backend/*.pre-deploy-backup.db
+*.bak
+# Environment files / secrets (e.g. JWT_SECRET)
+.env
+.env.*
+# HTTPS certificates and keys
+*.pem
+*.key
+*.crt
+
+# ---- Generated / local only ----
+node_modules/
+backend/__pycache__/
+__pycache__/
+*.pyc
+.venv/
+.uv-cache/
+.uv-python/
+*.log
