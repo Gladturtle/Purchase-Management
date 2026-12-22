@@ -57,11 +57,7 @@ npm install
 npm run dev        # http://localhost:5173, proxies /api to :8000
 ```
 
-On first run the database is created with a demo owner account, `owner@purchase.app` / `owner123`. Change it straight away:
-
-```bash
-python backend/set_owner.py
-```
+On first run the database is created with a demo owner account, `owner@purchase.app` / `owner123`. Change its password before real use.
 
 ### Deployment
 - Run `npm run build` to build the frontend into `dist/`.
@@ -73,7 +69,6 @@ python backend/set_owner.py
 
 ```
 backend/server.py      FastAPI app: schema and migrations, auth, all endpoints
-backend/set_owner.py   Change the owner's name, email and password
 src/main.jsx           React app (projects, report, status page, modals)
 src/styles.css         Styles
 dist/                  Production build served by Caddy
